@@ -12,6 +12,7 @@
     {"name":"esquerda_spawn","path":"rooms/Room1/Room1.yy",},
     {"name":"direita_spawn","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_733E1C7B","path":"rooms/Room1/Room1.yy",},
+    {"name":"inst_5A491AC2","path":"rooms/Room1/Room1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -35,6 +36,7 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_timer","path":"objects/obj_timer/obj_timer.yy",},"propertyId":{"name":"tempo_frame","path":"objects/obj_timer/obj_timer.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"3000",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_timer","path":"objects/obj_timer/obj_timer.yy",},"propertyId":{"name":"tempo_display","path":"objects/obj_timer/obj_timer.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"50",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":588.0,"y":42.0,},
+        {"$GMRInstance":"v4","%Name":"inst_5A491AC2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5A491AC2","objectId":{"name":"obj_perfume","path":"objects/obj_perfume/obj_perfume.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1008.0,"y":294.0,},
       ],"layers":[],"name":"Spawner","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Player","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_3267D501","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3267D501","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":416.0,"y":352.0,},

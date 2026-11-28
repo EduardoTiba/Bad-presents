@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Functions_sound",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Functions_sound",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
