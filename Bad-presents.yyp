@@ -35,8 +35,11 @@
   },
   "name":"Bad-presents",
   "resources":[
+    {"id":{"name":"obj_meia","path":"objects/obj_meia/obj_meia.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_meia","path":"sprites/spr_meia/spr_meia.yy",},},
     {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
   ],
   "resourceType":"GMProject",
