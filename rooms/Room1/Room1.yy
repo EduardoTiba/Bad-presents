@@ -11,6 +11,7 @@
     {"name":"baixo_spawner","path":"rooms/Room1/Room1.yy",},
     {"name":"esquerda_spawn","path":"rooms/Room1/Room1.yy",},
     {"name":"direita_spawn","path":"rooms/Room1/Room1.yy",},
+    {"name":"inst_733E1C7B","path":"rooms/Room1/Room1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -30,6 +31,10 @@
         {"$GMRInstance":"v4","%Name":"direita_spawn","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"direita_spawn","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"propertyId":{"name":"located_in","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1366.0,"y":384.0,},
+        {"$GMRInstance":"v4","%Name":"inst_733E1C7B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_733E1C7B","objectId":{"name":"obj_timer","path":"objects/obj_timer/obj_timer.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_timer","path":"objects/obj_timer/obj_timer.yy",},"propertyId":{"name":"tempo_frame","path":"objects/obj_timer/obj_timer.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"3000",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_timer","path":"objects/obj_timer/obj_timer.yy",},"propertyId":{"name":"tempo_display","path":"objects/obj_timer/obj_timer.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"50",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":588.0,"y":42.0,},
       ],"layers":[],"name":"Spawner","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Player","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_3267D501","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3267D501","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":416.0,"y":352.0,},
