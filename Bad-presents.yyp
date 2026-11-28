@@ -44,6 +44,7 @@
     {"id":{"name":"obj_timer","path":"objects/obj_timer/obj_timer.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Functions_sound","path":"scripts/Functions_sound/Functions_sound.yy",},},
+    {"id":{"name":"sfx_perfume","path":"sounds/sfx_perfume/sfx_perfume.yy",},},
     {"id":{"name":"sfx_walking","path":"sounds/sfx_walking/sfx_walking.yy",},},
     {"id":{"name":"spr_aroma_direita","path":"sprites/spr_aroma_direita/spr_aroma_direita.yy",},},
     {"id":{"name":"spr_aroma_esquerda","path":"sprites/spr_aroma_esquerda/spr_aroma_esquerda.yy",},},

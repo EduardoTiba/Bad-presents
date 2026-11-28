@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_aroma_direita",
-    "path":"sprites/spr_aroma_direita/spr_aroma_direita.yy",
+    "name":"spr_aroma_esquerda",
+    "path":"sprites/spr_aroma_esquerda/spr_aroma_esquerda.yy",
   },
   "spriteMaskId":null,
   "visible":true,
