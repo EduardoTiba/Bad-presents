@@ -1,6 +1,9 @@
+#region Movimentação
 //valores para mover o personagem
 hsp = (keyboard_check(ord("D")) - keyboard_check(ord("A"))) * vel;
 vsp = (keyboard_check(ord("S")) - keyboard_check(ord("W"))) * vel;
+
+var _correr = keyboard_check(vk_shift);
 
 if (hsp != 0 or vsp != 0)
 {
@@ -13,3 +16,14 @@ if (hsp != 0 or vsp != 0)
 	x += moveX;
 	y += moveY;
 }
+
+//correndo
+if (_correr)
+{
+	vel = 5;	
+}
+else
+{
+	vel = 2;
+}
+#endregion
