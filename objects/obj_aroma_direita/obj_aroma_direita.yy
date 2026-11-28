@@ -1,11 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"obj_aroma",
+  "%Name":"obj_aroma_direita",
   "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":2,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_aroma",
+  "name":"obj_aroma_direita",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -30,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_aroma",
-    "path":"sprites/spr_aroma/spr_aroma.yy",
+    "name":"spr_aroma_direita",
+    "path":"sprites/spr_aroma_direita/spr_aroma_direita.yy",
   },
   "spriteMaskId":null,
   "visible":true,

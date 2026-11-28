@@ -11,7 +11,7 @@ if (hsp != 0 or vsp != 0)
 	//tocando o som se for menor ou igual a zero
 	if (walk_sound_timer <= 0)
 	{
-		sfx(sfx_walking, 2, 0.8, 1.2);
+		sfx(sfx_walking, 2, 1, 1.6);
 		walk_sound_timer = walk_sound_tempo;
 	}
 	walk_sound_timer--;
