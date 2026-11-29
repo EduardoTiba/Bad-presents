@@ -6,8 +6,8 @@
   "name":"obj_aroma_esquerda",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Presentes",
+    "path":"folders/Objects/Presentes.yy",
   },
   "parentObjectId":{
     "name":"obj_aroma_direita",

@@ -10,8 +10,8 @@
   "name":"obj_meia",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Presentes",
+    "path":"folders/Objects/Presentes.yy",
   },
   "parentObjectId":null,
   "persistent":false,
