@@ -71,3 +71,7 @@ else
 	walk_sound_tempo = 30;
 }
 #endregion
+
+//impedindo que saia da room
+x = clamp(x, 20, room_width-20);
+y = clamp(y, 20, room_height-20);

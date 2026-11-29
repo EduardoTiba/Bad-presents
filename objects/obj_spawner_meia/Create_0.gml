@@ -5,7 +5,7 @@ timer_spawn_meia = 60;
 vel_meia = 5;
 
 //método para spawn desse objeto
-spawn_y = function(min_vel, max_vel, minor_x_position_spawn, major_x_position_spawn){
+spawn_y = function(min_vel, max_vel){
 	
 		if (timer_spawn_meia <= 0)
 		{
@@ -22,7 +22,7 @@ spawn_y = function(min_vel, max_vel, minor_x_position_spawn, major_x_position_sp
 		}
 }
 
-spawn_x = function(min_vel, max_vel, minor_y_position_spawn, major_y_position_spawn){
+spawn_x = function(min_vel, max_vel){
 	
 		if (timer_spawn_meia <= 0)
 		{
@@ -31,7 +31,7 @@ spawn_x = function(min_vel, max_vel, minor_y_position_spawn, major_y_position_sp
 			var _spawn_place_y = random_range(minor_y_position_spawn, major_y_position_spawn);
 			
 			//criando a meia
-			var _meia = instance_create_layer(x, y, "Presentes", obj_meia);
+			var _meia = instance_create_layer(x, _spawn_place_y, "Presentes", obj_meia);
 			_meia.hspeed = vel_meia;
 			
 			//iniciando o intervalo entre os spawns

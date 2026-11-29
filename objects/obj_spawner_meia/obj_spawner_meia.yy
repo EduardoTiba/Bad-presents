@@ -29,6 +29,10 @@
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"located_in","filters":[],"listItems":[],"multiselect":false,"name":"located_in","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"topo","varType":2,},
     {"$GMObjectProperty":"v2","%Name":"intervalo","filters":[],"listItems":[],"multiselect":false,"name":"intervalo","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"60","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"minor_y_position_spawn","filters":[],"listItems":[],"multiselect":false,"name":"minor_y_position_spawn","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
+    {"$GMObjectProperty":"v2","%Name":"major_y_position_spawn","filters":[],"listItems":[],"multiselect":false,"name":"major_y_position_spawn","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
+    {"$GMObjectProperty":"v2","%Name":"minor_x_position_spawn","filters":[],"listItems":[],"multiselect":false,"name":"minor_x_position_spawn","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0.0","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"major_x_position_spawn","filters":[],"listItems":[],"multiselect":false,"name":"major_x_position_spawn","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0.0","varType":0,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
