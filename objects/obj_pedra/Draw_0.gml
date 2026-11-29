@@ -1,7 +1,7 @@
 draw_self();
 draw_text(x, y, estado);
 
-if (tem_instrucao == true and timer_instruction < tempo_instruction)
+if (tem_instrucao == true)
 {
 	draw_set_font(fnt_instructions);
 	draw_set_halign(1);
