@@ -1,8 +1,7 @@
 draw_self();
 //instruções da partida 1
-if (room == rm_partida01 and tem_instrucao == true and global.instruction == false)
+if (tem_instrucao == true)
 {
-	//tem instrução
 	global.instruction = true;
 	
 	//definindo a fonte
@@ -12,7 +11,13 @@ if (room == rm_partida01 and tem_instrucao == true and global.instruction == fal
 	draw_set_valign(1);
 	
 	//texto
-	draw_text(x, y+20, "Um perfume estranho...")
+	draw_text(x, y+20, "Um perfume estranho...");
+	
+	//resetando draw sets
+	draw_set_font(-1);
+	draw_set_halign(-1);
+	draw_set_valign(-1);	
+	
 	
 }
 

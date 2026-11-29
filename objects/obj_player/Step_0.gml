@@ -1,5 +1,4 @@
 show_debug_overlay(1);
-condition_to_stop_game();
 #region Movimentação
 //valores para mover o personagem
 hsp = (keyboard_check(ord("D")) - keyboard_check(ord("A"))) * vel;
