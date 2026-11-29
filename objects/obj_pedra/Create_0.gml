@@ -57,6 +57,9 @@ state_machine = function(){
 			//vai atirar 4 vezes e depois vai embora
 			if (ja_atirados < limite and timer_tiro <= 0)
 			{
+				//som de atirar
+				sfx(sfx_pedra_atira, 3, 1, 1.3);
+				
 				//criando os três tiros que sairão simultâneamente
 				var _pedrinha_esquerda = instance_create_layer(x, y, "Presentes", obj_pedrinhas);
 				_pedrinha_esquerda.direction = 225;
