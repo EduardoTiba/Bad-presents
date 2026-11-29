@@ -5,26 +5,26 @@ switch (located_in)
 	case "topo":
 	{
 		//surgindo com a meia e definindo as possíveis velocidades
-		spawn_y(4, 6);
+		spawn_y(4, 6, 32, 800);
 	}
 	break;
 	
 	case "baixo":
 	{
-		spawn_y(-4, -6);
+		spawn_y(-4, -6, 32, 800);
 	}
 	break;
 	
 	//spawns horizontais
 	case "direita":
 	{
-		spawn_x(-4, -6);
+		spawn_x(-4, -6, 32, 448);
 	}
 	break;
 	
 	case "esquerda":
 	{
-		spawn_x(4, 6, 32, 450);
+		spawn_x(4, 6, 32, 448);
 	}
 	break;
 }

@@ -12,10 +12,6 @@
     {"name":"esquerda_spawn","path":"rooms/rm_partida01/rm_partida01.yy",},
     {"name":"direita_spawn","path":"rooms/rm_partida01/rm_partida01.yy",},
     {"name":"inst_2765024F","path":"rooms/rm_partida01/rm_partida01.yy",},
-    {"name":"inst_76EE3499","path":"rooms/rm_partida01/rm_partida01.yy",},
-    {"name":"inst_31FC6D38","path":"rooms/rm_partida01/rm_partida01.yy",},
-    {"name":"inst_3FB4A379","path":"rooms/rm_partida01/rm_partida01.yy",},
-    {"name":"inst_6547D95","path":"rooms/rm_partida01/rm_partida01.yy",},
     {"name":"inst_419862F3","path":"rooms/rm_partida01/rm_partida01.yy",},
   ],
   "isDnd":false,
@@ -27,21 +23,7 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_timer","path":"objects/obj_timer/obj_timer.yy",},"propertyId":{"name":"tempo_display","path":"objects/obj_timer/obj_timer.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"50",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":440.0,"y":48.0,},
       ],"layers":[],"name":"Timer","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRInstanceLayer":"","%Name":"Presentes","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_76EE3499","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_76EE3499","objectId":{"name":"obj_perfume","path":"objects/obj_perfume/obj_perfume.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_perfume","path":"objects/obj_perfume/obj_perfume.yy",},"propertyId":{"name":"tem_instrucao","path":"objects/obj_perfume/obj_perfume.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"True",},
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_perfume","path":"objects/obj_perfume/obj_perfume.yy",},"propertyId":{"name":"dir","path":"objects/obj_perfume/obj_perfume.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"direita",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":126.0,"y":423.0,},
-        {"$GMRInstance":"v4","%Name":"inst_31FC6D38","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_31FC6D38","objectId":{"name":"obj_perfume","path":"objects/obj_perfume/obj_perfume.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_perfume","path":"objects/obj_perfume/obj_perfume.yy",},"propertyId":{"name":"dir","path":"objects/obj_perfume/obj_perfume.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"esquerda",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":800.0,"y":423.0,},
-        {"$GMRInstance":"v4","%Name":"inst_3FB4A379","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3FB4A379","objectId":{"name":"obj_pedra","path":"objects/obj_pedra/obj_pedra.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_pedra","path":"objects/obj_pedra/obj_pedra.yy",},"propertyId":{"name":"tem_instrucao","path":"objects/obj_pedra/obj_pedra.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"True",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":404.0,"y":0.0,},
-        {"$GMRInstance":"v4","%Name":"inst_6547D95","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6547D95","objectId":{"name":"obj_meia","path":"objects/obj_meia/obj_meia.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_meia","path":"objects/obj_meia/obj_meia.yy",},"propertyId":{"name":"tem_instrucao","path":"objects/obj_meia/obj_meia.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"True",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8.0,"y":81.0,},
-      ],"layers":[],"name":"Presentes","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+    {"$GMRInstanceLayer":"","%Name":"Presentes","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[],"layers":[],"name":"Presentes","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Spawner","depth":300,"effectEnabled":true,"effectType":null,"gridX":42,"gridY":42,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"topo_spawner","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"topo_spawner","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"propertyId":{"name":"intervalo","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"60",},
