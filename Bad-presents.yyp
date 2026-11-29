@@ -45,6 +45,7 @@
     {"id":{"name":"obj_aroma_direita","path":"objects/obj_aroma_direita/obj_aroma_direita.yy",},},
     {"id":{"name":"obj_aroma_esquerda","path":"objects/obj_aroma_esquerda/obj_aroma_esquerda.yy",},},
     {"id":{"name":"obj_botao","path":"objects/obj_botao/obj_botao.yy",},},
+    {"id":{"name":"obj_checador_player","path":"objects/obj_checador_player/obj_checador_player.yy",},},
     {"id":{"name":"obj_meia","path":"objects/obj_meia/obj_meia.yy",},},
     {"id":{"name":"obj_pedra","path":"objects/obj_pedra/obj_pedra.yy",},},
     {"id":{"name":"obj_pedrinhas","path":"objects/obj_pedrinhas/obj_pedrinhas.yy",},},

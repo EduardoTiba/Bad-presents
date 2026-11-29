@@ -1,1 +1,3 @@
 sfx(sfx_perdeu, 6, 1, 1);
+global.perdeu_player = true;
+image_alpha -= 0.09;
