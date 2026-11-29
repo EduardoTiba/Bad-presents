@@ -24,7 +24,7 @@ switch (located_in)
 	
 	case "esquerda":
 	{
-		spawn_x(4, 6);
+		spawn_x(4, 6, 32, 450);
 	}
 	break;
 }

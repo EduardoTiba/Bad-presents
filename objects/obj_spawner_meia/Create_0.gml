@@ -1,5 +1,5 @@
 //variável de intervalo entre os spawns
-timer_spawn_meia = 0;
+timer_spawn_meia = 60;
 
 //velocidade das meias
 vel_meia = 5;
