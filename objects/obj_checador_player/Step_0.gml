@@ -3,3 +3,9 @@ if (global.perdeu_player == true)
 {
 	layer_sequence_create("Transicao", 0, 0, sq_fade_out);
 }
+
+//se o player ganhou, vai para a tela de vitória
+if (global.ganhou == true)
+{
+	global.destino = rm_vitoria;
+}

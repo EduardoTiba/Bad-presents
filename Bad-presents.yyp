@@ -66,6 +66,7 @@
     {"id":{"name":"rm_pedra","path":"rooms/rm_pedra/rm_pedra.yy",},},
     {"id":{"name":"rm_perfume","path":"rooms/rm_perfume/rm_perfume.yy",},},
     {"id":{"name":"rm_selecao","path":"rooms/rm_selecao/rm_selecao.yy",},},
+    {"id":{"name":"rm_vitoria","path":"rooms/rm_vitoria/rm_vitoria.yy",},},
     {"id":{"name":"Function_stop_game","path":"scripts/Function_stop_game/Function_stop_game.yy",},},
     {"id":{"name":"Functions_sound","path":"scripts/Functions_sound/Functions_sound.yy",},},
     {"id":{"name":"sc_global","path":"scripts/sc_global/sc_global.yy",},},
@@ -76,6 +77,7 @@
     {"id":{"name":"sq_rm_meia","path":"sequences/sq_rm_meia/sq_rm_meia.yy",},},
     {"id":{"name":"sq_rm_pedra","path":"sequences/sq_rm_pedra/sq_rm_pedra.yy",},},
     {"id":{"name":"sq_rm_perfume","path":"sequences/sq_rm_perfume/sq_rm_perfume.yy",},},
+    {"id":{"name":"sq_rm_vitoria","path":"sequences/sq_rm_vitoria/sq_rm_vitoria.yy",},},
     {"id":{"name":"sfx_perdeu","path":"sounds/sfx_perdeu/sfx_perdeu.yy",},},
     {"id":{"name":"sfx_perfume","path":"sounds/sfx_perfume/sfx_perfume.yy",},},
     {"id":{"name":"sfx_walking","path":"sounds/sfx_walking/sfx_walking.yy",},},
@@ -102,6 +104,7 @@
     {"roomId":{"name":"rm_meia","path":"rooms/rm_meia/rm_meia.yy",},},
     {"roomId":{"name":"rm_pedra","path":"rooms/rm_pedra/rm_pedra.yy",},},
     {"roomId":{"name":"rm_perfume","path":"rooms/rm_perfume/rm_perfume.yy",},},
+    {"roomId":{"name":"rm_vitoria","path":"rooms/rm_vitoria/rm_vitoria.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
