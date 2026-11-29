@@ -5,7 +5,7 @@ global.transition = false;
 global.instruction = false;
 
 //destino entre rooms
-global.destino = rm_partida01;
+global.destino = rm_selecao;
 
 //checa se ganhou
 global.ganhou = false;
