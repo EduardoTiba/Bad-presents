@@ -56,6 +56,7 @@
     {"id":{"name":"obj_pedrinhas","path":"objects/obj_pedrinhas/obj_pedrinhas.yy",},},
     {"id":{"name":"obj_perfume","path":"objects/obj_perfume/obj_perfume.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_seta","path":"objects/obj_seta/obj_seta.yy",},},
     {"id":{"name":"obj_soundtracker","path":"objects/obj_soundtracker/obj_soundtracker.yy",},},
     {"id":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},},
     {"id":{"name":"obj_spawner_pedras","path":"objects/obj_spawner_pedras/obj_spawner_pedras.yy",},},
