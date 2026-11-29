@@ -1,4 +1,4 @@
-tempo_spawn = 180;
+//tempo desse timer definido em "variables definitions"
 timer_spawn = 0;
 
 spawn_pedra = function(x_minor_position_spawn, x_major_position_spawn){
