@@ -1,3 +1,7 @@
+//tempo das instruções
+timer_instruction = 0;
+tempo_instruction = 600;
+
 intervalo = 600; //10 segundos
 
 solta_aroma = function(){
