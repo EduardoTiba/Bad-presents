@@ -8,4 +8,5 @@ if (global.perdeu_player == true)
 if (global.ganhou == true)
 {
 	global.destino = rm_vitoria;
+	layer_sequence_create("Transicao", 0, 0, sq_fade_out);
 }

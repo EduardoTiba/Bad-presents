@@ -3,7 +3,7 @@
   "%Name":"spr_meia",
   "bboxMode":2,
   "bbox_bottom":30,
-  "bbox_left":14,
+  "bbox_left":12,
   "bbox_right":31,
   "bbox_top":8,
   "collisionKind":1,
