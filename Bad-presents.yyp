@@ -49,6 +49,7 @@
     {"id":{"name":"Functions_sound","path":"scripts/Functions_sound/Functions_sound.yy",},},
     {"id":{"name":"sc_global","path":"scripts/sc_global/sc_global.yy",},},
     {"id":{"name":"sc_transition_functions","path":"scripts/sc_transition_functions/sc_transition_functions.yy",},},
+    {"id":{"name":"sq_fade_in","path":"sequences/sq_fade_in/sq_fade_in.yy",},},
     {"id":{"name":"sq_fade_out","path":"sequences/sq_fade_out/sq_fade_out.yy",},},
     {"id":{"name":"sfx_perfume","path":"sounds/sfx_perfume/sfx_perfume.yy",},},
     {"id":{"name":"sfx_walking","path":"sounds/sfx_walking/sfx_walking.yy",},},
