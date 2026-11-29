@@ -1,1 +1,1 @@
-show_debug_message(global.perdeu_player);
+show_debug_message(global.destino);

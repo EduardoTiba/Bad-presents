@@ -63,6 +63,8 @@
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"id":{"name":"rm_partida01","path":"rooms/rm_partida01/rm_partida01.yy",},},
     {"id":{"name":"rm_partida02","path":"rooms/rm_partida02/rm_partida02.yy",},},
+    {"id":{"name":"rm_pedra","path":"rooms/rm_pedra/rm_pedra.yy",},},
+    {"id":{"name":"rm_perfume","path":"rooms/rm_perfume/rm_perfume.yy",},},
     {"id":{"name":"rm_selecao","path":"rooms/rm_selecao/rm_selecao.yy",},},
     {"id":{"name":"Function_stop_game","path":"scripts/Function_stop_game/Function_stop_game.yy",},},
     {"id":{"name":"Functions_sound","path":"scripts/Functions_sound/Functions_sound.yy",},},
@@ -98,6 +100,8 @@
     {"roomId":{"name":"rm_selecao","path":"rooms/rm_selecao/rm_selecao.yy",},},
     {"roomId":{"name":"rm_partida02","path":"rooms/rm_partida02/rm_partida02.yy",},},
     {"roomId":{"name":"rm_meia","path":"rooms/rm_meia/rm_meia.yy",},},
+    {"roomId":{"name":"rm_pedra","path":"rooms/rm_pedra/rm_pedra.yy",},},
+    {"roomId":{"name":"rm_perfume","path":"rooms/rm_perfume/rm_perfume.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
