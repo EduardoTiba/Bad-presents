@@ -70,6 +70,7 @@
     {"id":{"name":"spr_pedra","path":"sprites/spr_pedra/spr_pedra.yy",},},
     {"id":{"name":"spr_pedrinhas","path":"sprites/spr_pedrinhas/spr_pedrinhas.yy",},},
     {"id":{"name":"spr_perfume","path":"sprites/spr_perfume/spr_perfume.yy",},},
+    {"id":{"name":"spr_player_walking","path":"sprites/spr_player_walking/spr_player_walking.yy",},},
     {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
   ],
   "resourceType":"GMProject",

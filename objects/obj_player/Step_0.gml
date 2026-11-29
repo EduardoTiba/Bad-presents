@@ -8,6 +8,24 @@ var _correr = keyboard_check(vk_shift);
 
 if (hsp != 0 or vsp != 0)
 {
+	//animações:
+	if (hsp > 0)
+	{
+		sprite_index = animation[1];
+		image_speed = anim_vel;
+		image_xscale = 1.5;
+	}
+	if (hsp < 0)
+	{
+		sprite_index = animation[1];
+		image_speed = anim_vel;
+		image_xscale = -1.5;
+	}
+	if (vsp < 0 or vsp > 0)
+	{
+		sprite_index = animation[1];
+		image_speed = anim_vel;
+	}
 	//tocando o som se for menor ou igual a zero
 	if (walk_sound_timer <= 0)
 	{
@@ -25,17 +43,26 @@ if (hsp != 0 or vsp != 0)
 	x += moveX;
 	y += moveY;
 }
+else
+{
+	//se estiver parado, fica na animação de parado
+	sprite_index = animation[0];
+	image_speed = anim_vel;
+}
 
 //correndo
 if (_correr)
 {
+	//a animação fica mais rápida
+	anim_vel = 3;
 	//a velocidade aumenta
-	vel = 5;
+	vel = 4;
 	//o sfx de andar aumenta o ritimo
 	walk_sound_tempo = 20;
 }
 else
 {
+	anim_vel = 2;
 	vel = 2;
 	walk_sound_tempo = 30;
 }
