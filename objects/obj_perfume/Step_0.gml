@@ -1,3 +1,4 @@
+condition_to_stop_game();
 //diminuíndo o timer do intervalo
 intervalo--;
 

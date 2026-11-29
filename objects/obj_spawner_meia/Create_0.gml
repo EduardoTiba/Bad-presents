@@ -1,3 +1,4 @@
+condition_to_stop_game();
 //variável de intervalo entre os spawns
 timer_spawn_meia = 0;
 

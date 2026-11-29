@@ -26,7 +26,9 @@
     {"$GMFolder":"","%Name":"Tile Sets","folderPath":"folders/Tile Sets.yy","name":"Tile Sets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Timelines","folderPath":"folders/Timelines.yy","name":"Timelines","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
-  "ForcedPrefabProjectReferences":[],
+  "ForcedPrefabProjectReferences":[
+    {"link":"io.gamemaker.sdfshaders-1.0.0","name":"io.gamemaker.sdfshaders-1.0.0","path":"io.gamemaker.sdfshaders-1.0.0.yyp",},
+  ],
   "IncludedFiles":[],
   "isEcma":false,
   "LibraryEmitters":[],
@@ -35,6 +37,7 @@
   },
   "name":"Bad-presents",
   "resources":[
+    {"id":{"name":"fnt_instructions","path":"fonts/fnt_instructions/fnt_instructions.yy",},},
     {"id":{"name":"obj_aroma_direita","path":"objects/obj_aroma_direita/obj_aroma_direita.yy",},},
     {"id":{"name":"obj_aroma_esquerda","path":"objects/obj_aroma_esquerda/obj_aroma_esquerda.yy",},},
     {"id":{"name":"obj_meia","path":"objects/obj_meia/obj_meia.yy",},},
@@ -46,6 +49,7 @@
     {"id":{"name":"obj_spawner_pedras","path":"objects/obj_spawner_pedras/obj_spawner_pedras.yy",},},
     {"id":{"name":"obj_timer","path":"objects/obj_timer/obj_timer.yy",},},
     {"id":{"name":"rm_partida01","path":"rooms/rm_partida01/rm_partida01.yy",},},
+    {"id":{"name":"Function_stop_game","path":"scripts/Function_stop_game/Function_stop_game.yy",},},
     {"id":{"name":"Functions_sound","path":"scripts/Functions_sound/Functions_sound.yy",},},
     {"id":{"name":"sc_global","path":"scripts/sc_global/sc_global.yy",},},
     {"id":{"name":"sc_transition_functions","path":"scripts/sc_transition_functions/sc_transition_functions.yy",},},
