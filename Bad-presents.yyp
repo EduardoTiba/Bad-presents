@@ -84,6 +84,7 @@
     {"id":{"name":"sfx_walking","path":"sounds/sfx_walking/sfx_walking.yy",},},
     {"id":{"name":"spr_aroma_direita","path":"sprites/spr_aroma_direita/spr_aroma_direita.yy",},},
     {"id":{"name":"spr_aroma_esquerda","path":"sprites/spr_aroma_esquerda/spr_aroma_esquerda.yy",},},
+    {"id":{"name":"spr_arvore_de_natal","path":"sprites/spr_arvore_de_natal/spr_arvore_de_natal.yy",},},
     {"id":{"name":"spr_bg_to_transition","path":"sprites/spr_bg_to_transition/spr_bg_to_transition.yy",},},
     {"id":{"name":"spr_botao","path":"sprites/spr_botao/spr_botao.yy",},},
     {"id":{"name":"spr_chao","path":"sprites/spr_chao/spr_chao.yy",},},
