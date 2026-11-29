@@ -8,7 +8,6 @@
   "instanceCreationOrder":[
     {"name":"inst_3267D501","path":"rooms/rm_partida01/rm_partida01.yy",},
     {"name":"topo_spawner","path":"rooms/rm_partida01/rm_partida01.yy",},
-    {"name":"baixo_spawner","path":"rooms/rm_partida01/rm_partida01.yy",},
     {"name":"esquerda_spawn","path":"rooms/rm_partida01/rm_partida01.yy",},
     {"name":"direita_spawn","path":"rooms/rm_partida01/rm_partida01.yy",},
     {"name":"inst_2765024F","path":"rooms/rm_partida01/rm_partida01.yy",},
@@ -58,10 +57,6 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"propertyId":{"name":"minor_x_position_spawn","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"96",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"propertyId":{"name":"major_x_position_spawn","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"768",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":432.0,"y":-16.0,},
-        {"$GMRInstance":"v4","%Name":"baixo_spawner","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"baixo_spawner","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"propertyId":{"name":"located_in","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"",},
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"propertyId":{"name":"intervalo","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"60",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":420.0,"y":504.0,},
         {"$GMRInstance":"v4","%Name":"esquerda_spawn","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"esquerda_spawn","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"propertyId":{"name":"located_in","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"esquerda",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_spawner_meia","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"propertyId":{"name":"intervalo","path":"objects/obj_spawner_meia/obj_spawner_meia.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"60",},
