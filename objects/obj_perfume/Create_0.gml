@@ -16,6 +16,6 @@ solta_aroma = function(){
 			var _aroma_esquerda = instance_create_layer(x, y, "Presentes", obj_aroma_esquerda);	
 			_aroma_esquerda.hspeed = -1;
 		}
-		
+		break;
 	}
 }
