@@ -1,3 +1,7 @@
+//variáveis para as intruções
+timer_instruction = 0; 
+tempo_instruction = 660;
+
 //esse objeto sempre virá por cima
 
 //variáveis para o estado de "carregando"
