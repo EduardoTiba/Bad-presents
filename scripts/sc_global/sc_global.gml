@@ -6,3 +6,6 @@ global.instruction = false;
 
 //destino entre rooms
 global.destino = rm_partida01;
+
+//checa se ganhou
+global.ganhou = false;

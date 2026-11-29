@@ -5,5 +5,5 @@ tempo_display = round(tempo_frame/60);
 
 if (tempo_display < 0)
 {
-		show_message("acabou");
+		global.ganhou = true;
 }
