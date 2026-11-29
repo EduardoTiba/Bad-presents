@@ -31,4 +31,4 @@ switch (located_in)
 
 timer_spawn_meia--;
 
-show_debug_message(timer_spawn_meia);
+//show_debug_message(timer_spawn_meia);
