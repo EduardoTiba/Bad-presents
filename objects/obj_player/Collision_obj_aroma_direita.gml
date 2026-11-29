@@ -6,4 +6,4 @@ global.perdeu_player = true;
 image_alpha -= 0.09;
 
 //direcionando o jogador para a tela de derrota do perfume
-global.destino = r
+global.destino = rm_perfume;
