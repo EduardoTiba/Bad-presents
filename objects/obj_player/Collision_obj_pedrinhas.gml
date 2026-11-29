@@ -1,0 +1,1 @@
+sfx(sfx_perdeu, 6, 1, 1);

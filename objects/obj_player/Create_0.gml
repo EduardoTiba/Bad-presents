@@ -1,3 +1,6 @@
+//ao ser criado, considera-se que ainda não perdeu 
+global.perdeu_player = false;
+
 //variáveis de movimento
 hsp = 0;
 vsp = 0;

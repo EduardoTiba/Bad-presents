@@ -9,3 +9,5 @@ global.destino = rm_selecao;
 
 //checa se ganhou
 global.ganhou = false;
+//checa se perdeu
+global.perdeu_player = false

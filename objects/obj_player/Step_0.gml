@@ -1,4 +1,8 @@
+//Aqui é para quando o player estiver desaparecendo quando perde
+if (image_alpha < 1) { instance_destroy(); }
+
 //show_debug_overlay(1);
+if (global.perdeu_player == true) { exit; }
 #region Movimentação
 //valores para mover o personagem
 hsp = (keyboard_check(ord("D")) - keyboard_check(ord("A"))) * vel;

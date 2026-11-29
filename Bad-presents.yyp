@@ -64,6 +64,7 @@
     {"id":{"name":"sq_fade_in","path":"sequences/sq_fade_in/sq_fade_in.yy",},},
     {"id":{"name":"sq_fade_out","path":"sequences/sq_fade_out/sq_fade_out.yy",},},
     {"id":{"name":"sq_menu","path":"sequences/sq_menu/sq_menu.yy",},},
+    {"id":{"name":"sfx_perdeu","path":"sounds/sfx_perdeu/sfx_perdeu.yy",},},
     {"id":{"name":"sfx_perfume","path":"sounds/sfx_perfume/sfx_perfume.yy",},},
     {"id":{"name":"sfx_walking","path":"sounds/sfx_walking/sfx_walking.yy",},},
     {"id":{"name":"spr_aroma_direita","path":"sprites/spr_aroma_direita/spr_aroma_direita.yy",},},
