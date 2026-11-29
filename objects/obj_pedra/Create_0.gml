@@ -7,7 +7,7 @@ tempo_carregando = 120;
 //variáveis para o estado de "atirando"
 //limites para os tiros
 ja_atirados = 0;
-limite = 4;
+limite = 5;
 //intervalo
 timer_tiro = 0;
 tempo_tiro = 60;
@@ -79,7 +79,10 @@ state_machine = function(){
 			timer_tiro--;
 			
 			//quando o limite for atingido, vai para o estado de "saindo"
-			if (ja_atirados 
+			if (ja_atirados >= limite)
+			{
+				estado = "saindo";
+			}
 		}
 		break;
 	}
