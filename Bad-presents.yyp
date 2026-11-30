@@ -84,6 +84,7 @@
     {"id":{"name":"sq_rm_pedra","path":"sequences/sq_rm_pedra/sq_rm_pedra.yy",},},
     {"id":{"name":"sq_rm_perfume","path":"sequences/sq_rm_perfume/sq_rm_perfume.yy",},},
     {"id":{"name":"sq_rm_vitoria","path":"sequences/sq_rm_vitoria/sq_rm_vitoria.yy",},},
+    {"id":{"name":"sq_tutorial","path":"sequences/sq_tutorial/sq_tutorial.yy",},},
     {"id":{"name":"sfx_pedra_atira","path":"sounds/sfx_pedra_atira/sfx_pedra_atira.yy",},},
     {"id":{"name":"sfx_perdeu","path":"sounds/sfx_perdeu/sfx_perdeu.yy",},},
     {"id":{"name":"sfx_perfume","path":"sounds/sfx_perfume/sfx_perfume.yy",},},

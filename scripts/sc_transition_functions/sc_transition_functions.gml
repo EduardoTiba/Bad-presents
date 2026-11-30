@@ -9,3 +9,7 @@ function muda_room(){
 function sem_transicao(){
 	global.transition = false;
 }
+
+function acaba_sequence(){
+	sequence_destroy(sq_tutorial);	
+}
