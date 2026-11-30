@@ -34,7 +34,7 @@
   "playbackSpeedType":0,
   "resourceType":"GMSequence",
   "resourceVersion":"2.0",
-  "seqHeight":504.51797,
+  "seqHeight":504.0,
   "seqWidth":896.0,
   "showBackdrop":true,
   "showBackdropImage":false,
