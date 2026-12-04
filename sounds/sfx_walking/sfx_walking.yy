@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"sfx_walking.wav",
-  "volume":0.9,
+  "volume":0.3,
 }
